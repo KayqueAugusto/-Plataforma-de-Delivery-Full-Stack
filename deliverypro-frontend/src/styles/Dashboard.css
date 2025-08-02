@@ -1,0 +1,27 @@
+.dashboard {
+  background-color: #f5f5f5;
+  padding: 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+
+.dashboard h1 {
+  color: #000000;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.dashboard p {
+  color: #161616;
+  font-weight: bolder;
+}
+.cards-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px auto 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
